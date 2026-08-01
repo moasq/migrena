@@ -16,29 +16,29 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="date">Last updated: March 28, 2026</p>
+    <p class="date">Last updated: August 2, 2026</p>
 
     <p>Migrena ("the app") is committed to protecting your privacy. This Privacy Policy explains how we handle your information.</p>
 
     <h2>1. Data Stored on Your Device</h2>
     <p>The app stores the following data locally on your device:</p>
     <ul>
-        <li>Migraine logs (severity, location, duration, triggers, notes)</li>
-        <li>Health data from Apple HealthKit (sleep, steps, heart rate variability) — only with your explicit permission</li>
-        <li>Weather data from Apple WeatherKit (temperature, humidity, barometric pressure)</li>
-        <li>Onboarding profile data (gender, frequency, lifestyle baselines)</li>
+        <li>Migraine diary data, including symptoms, medications, treatment outcomes, daily check-ins, MIDAS responses, and any notes you enter</li>
+        <li>Health data read from Apple HealthKit (sleep, steps, heart rate variability, resting heart rate, and optional menstrual-flow records) — only after you grant the relevant permission</li>
+        <li>Weather observations retrieved from Apple WeatherKit (temperature, humidity, and barometric pressure)</li>
+        <li>Onboarding profile data and personal baselines you choose to provide</li>
         <li>App preferences and settings</li>
     </ul>
-    <p>All health and migraine data is stored locally using Apple's SwiftData framework and protected by iOS device-level encryption.</p>
+    <p>Your migraine diary and imported health observations are stored locally using Apple's SwiftData framework and are protected by iOS device-level security. Migrena does not operate an account server or cloud database for your diary.</p>
 
-    <h2>2. On-Device AI</h2>
-    <p>Migrena uses on-device artificial intelligence (Apple Foundation Models) to analyze your migraine patterns and generate predictions. All AI processing happens locally on your device. No migraine data, health data, or personal information is sent to any cloud AI service.</p>
+    <h2>2. Analysis and On-Device Processing</h2>
+    <p>Migrena calculates diary summaries, comparisons, and possible recurring contexts from your own recorded data. These results describe the records available in the app; they are not predictions, diagnoses, or proof that a factor caused an attack. The current release uses deterministic, evidence-bound analysis for user-facing insights. If an eligible release uses Apple Foundation Models to help phrase an insight, that processing occurs on your device, is quality-gated against the underlying records, and falls back to deterministic wording when it cannot be verified. Migraine, health, and personal data is not sent to a cloud AI service.</p>
 
     <h2>3. Analytics</h2>
-    <p>Migrena uses Mixpanel to collect anonymous usage analytics such as screen views, feature usage, and subscription events. This helps us improve the app experience. No health data, migraine logs, severity scores, trigger details, or personally identifiable information is ever sent to Mixpanel.</p>
+    <p>Migrena does not include a third-party product analytics SDK and does not send screen views, feature usage, migraine logs, health readings, or notes to an analytics provider.</p>
 
     <h2>4. HealthKit Data</h2>
-    <p>If you grant permission, Migrena reads health data from Apple HealthKit, including sleep analysis, step count, and heart rate variability. This data is:</p>
+    <p>If you grant permission, Migrena reads the HealthKit types listed in section 1. Apple does not reveal whether read access to an individual HealthKit type was denied, so Migrena reports whether access was requested and whether readable data is available rather than claiming a private read decision it cannot know. HealthKit data is:</p>
     <ul>
         <li>Used exclusively to correlate health patterns with migraine occurrences</li>
         <li>Processed entirely on your device</li>
@@ -48,29 +48,29 @@
     </ul>
 
     <h2>5. Location Data</h2>
-    <p>Migrena requests location access solely to retrieve weather conditions (barometric pressure, temperature, humidity) from Apple WeatherKit. Your location is not stored, logged, or transmitted to any server beyond Apple's weather service.</p>
+    <p>Migrena requests location access solely to retrieve weather conditions from Apple WeatherKit. Your coordinates are not stored in your migraine diary or sent to a Migrena server. Apple receives the location needed to provide its weather service under Apple's terms.</p>
 
     <h2>6. Third-Party Services</h2>
     <ul>
-        <li><strong>RevenueCat</strong> — manages in-app subscriptions. Only anonymous transaction data is processed.</li>
-        <li><strong>Mixpanel</strong> — collects anonymous app usage analytics. No health data is shared.</li>
+        <li><strong>Apple App Store and StoreKit</strong> — process purchases and provide the app's authoritative entitlement and product information.</li>
+        <li><strong>RevenueCat</strong> — receives an anonymous app-user identifier and signed App Store transaction information to support purchase validation and subscription operations. It does not receive your migraine diary, HealthKit data, weather observations, or notes.</li>
         <li><strong>Apple WeatherKit</strong> — retrieves weather data based on your location.</li>
         <li><strong>Apple HealthKit</strong> — reads health data with your permission.</li>
     </ul>
 
     <h2>7. Data Sharing</h2>
-    <p>We do not share, sell, rent, or trade any health or personal data with third parties. The only data that leaves your device is:</p>
+    <p>We do not sell, rent, or use your health or migraine data for advertising. Data leaves your device only for these limited operations:</p>
     <ul>
-        <li>Anonymous usage analytics sent to Mixpanel (no health data included)</li>
-        <li>Anonymous subscription transaction data processed by Apple and RevenueCat</li>
-        <li>PDF reports you choose to export and share manually</li>
+        <li>Your approximate device location is sent to Apple when the app requests WeatherKit conditions</li>
+        <li>Purchase transaction information is processed by Apple and RevenueCat as described above</li>
+        <li>Reports or exports leave the app only when you explicitly choose a destination in the iOS share sheet</li>
     </ul>
 
     <h2>8. Children's Privacy</h2>
     <p>Migrena is not directed at children under 13. We do not knowingly collect personal information from children.</p>
 
     <h2>9. Data Deletion</h2>
-    <p>You can delete all your data at any time from Settings within the app. Deleting the app also removes all locally stored data.</p>
+    <p>You can delete the locally stored migraine diary, profile, preferences, generated insight cache, generated report files, and pending app notifications from Settings. Deleting the app also removes its locally stored data. This action does not cancel an App Store subscription or erase purchase records retained by Apple or RevenueCat for transaction, entitlement, fraud-prevention, tax, or legal purposes. Subscriptions can be managed in your Apple ID account settings.</p>
 
     <h2>10. Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. Changes will be posted within the app and on this page.</p>
